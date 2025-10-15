@@ -1,0 +1,28 @@
+# Bloquear acesso a arquivos JSON
+<FilesMatch "\.(json)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+<Files "swagger.json">
+    Order Deny,Allow
+    Allow from all
+</Files>
+
+# Bloquear acesso a arquivos SQL
+<FilesMatch "\.(sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Bloquear acesso a arquivos ZIP
+<FilesMatch "\.(zip)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Bloquear acesso a todos os arquivos .htaccess para segurança
+<FilesMatch "^\.ht">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>

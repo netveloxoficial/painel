@@ -1,0 +1,7 @@
+{
+    "require": {
+        "ramsey/uuid": "^4.7",
+        "zircote/swagger-php": "^4.9",
+        "phpseclib/phpseclib": "~3.0"
+    }
+}
